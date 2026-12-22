@@ -1,6 +1,6 @@
 # EXOLENS · 职业训练库
 
-EXOLENS 的私有只读数据源。20 张比赛地图，435 回合，64 Hz。仅供非商业研究与教学。
+EXOLENS 的公开职业复盘数据源。20 张比赛地图，435 回合，64 Hz。仅供非商业研究与教学。
 
 | 地图 | 场次 | 目录 |
 | --- | ---: | --- |
@@ -14,6 +14,10 @@ EXOLENS 的私有只读数据源。20 张比赛地图，435 回合，64 Hz。仅
 
 主选手覆盖 donk 11 场、m0NESY 11 场和 ZywOo 12 场。多位选手同场时分别计入。
 
+## 如何同步
+
+EXOLENS 2.3 及以上版本可在「职业参考」中选择「一键同步全部」，也可以按地图、选手或比赛单独下载。客户端只读访问公开目录，无需 GitHub 账号、令牌或 GitHub CLI。已经缓存且版本相同的文件会跳过。程序安装包不包含比赛录像。
+
 ## 文件约定
 
 - [catalog.json](catalog.json) 给出版本、地图、赛事、HLTV 编号、选手、回合数、文件大小及 SHA-256。main 是发布分支。
@@ -23,6 +27,6 @@ EXOLENS 的私有只读数据源。20 张比赛地图，435 回合，64 Hz。仅
 
 ## 来源和限制
 
-18 场由 [CS2 S-Tier Demos](https://github.com/weyoung-open-lab/cs2-s-tier-demos) 的逐 tick 数据和事件重编。原始转换来自 zhangx1ang 在 Kaggle 发布的数据集，比赛录像来自 HLTV.org，赛事元数据来自 [Liquipedia](https://liquipedia.net/counterstrike/)（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）。整理后的赛事元数据沿用该许可。遵守[上游使用条款](https://github.com/weyoung-open-lab/cs2-s-tier-demos/blob/main/TERMS.md)，限非商业研究与教学，勿用于选手公开职业活动之外的识别或联系。部分场次缺少真实受闪时长、蹲姿和完整购买记录，火焰范围、投掷物落点和姿态可能为估算。
+18 场由 [CS2 S-Tier Demos](https://github.com/weyoung-open-lab/cs2-s-tier-demos) 的逐 tick 数据和事件重编。原始转换来自 zhangx1ang 在 Kaggle 发布的数据集，比赛录像来自 HLTV.org，赛事元数据来自 [Liquipedia](https://liquipedia.net/counterstrike/)（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）。整理后的赛事元数据沿用该许可。遵守[上游使用条款](https://github.com/weyoung-open-lab/cs2-s-tier-demos/blob/main/TERMS.md)，限非商业研究与教学，勿用于选手公开职业活动之外的识别或联系。部分场次缺少真实受闪时长、蹲姿和完整背包记录，火焰范围、投掷物落点和姿态可能为估算。
 
 另两场来自 [Awpy fixtures](https://github.com/pnxenopoulos/awpy-fixtures/blob/main/manifest.json)，B8 对 Vitality（2394170）和 9z 对 PARIVISION（2395492），由 demoinfocs-golang v5.3.0 提取。数据仅供复盘，项目与 Valve、HLTV、队伍或选手无隶属关系。
