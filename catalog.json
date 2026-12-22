@@ -1,0 +1,519 @@
+{
+  "schema": 1,
+  "version": "8739119ee5b1",
+  "packs": [
+    {
+      "tag": "2393243_m3_de_ancient",
+      "map": "de_ancient",
+      "label": "Vitality vs FURIA · ANCIENT · 2393243",
+      "series": "Intel Extreme Masters Rio 2026",
+      "rounds": 23,
+      "players": [
+        "ZywOo",
+        "ropz",
+        "flameZ",
+        "apEX",
+        "yuurih",
+        "KSCERATO",
+        "FalleN",
+        "molodoy",
+        "YEKINDAR",
+        "mezii"
+      ],
+      "stars": [
+        "ZywOo"
+      ],
+      "path": "maps/de_ancient/2393243_m3_de_ancient.zip",
+      "bytes": 5400049,
+      "sha256": "200aa6b6d4a09a90dda41acf8c6033b6f18bcef3496400d69d888dee68cbd89d"
+    },
+    {
+      "tag": "2394156_m3_de_ancient",
+      "map": "de_ancient",
+      "label": "Spirit vs Falcons · ANCIENT · 2394156",
+      "series": "PGL Astana 2026",
+      "rounds": 23,
+      "players": [
+        "donk",
+        "m0NESY",
+        "karrigan",
+        "tN1R",
+        "NiKo",
+        "magixx",
+        "zont1x",
+        "kyousuke",
+        "sh1ro",
+        "TeSeS"
+      ],
+      "stars": [
+        "donk",
+        "m0NESY"
+      ],
+      "path": "maps/de_ancient/2394156_m3_de_ancient.zip",
+      "bytes": 5767567,
+      "sha256": "cc3b3c5c2a5bbc6cf32fe738c140d01a23e966d62e69d4def6bdb731ed69872c"
+    },
+    {
+      "tag": "2396949_m2_de_ancient",
+      "map": "de_ancient",
+      "label": "Falcons vs Spirit · ANCIENT · 2396949",
+      "series": "BLAST Open Fall 2026",
+      "rounds": 24,
+      "players": [
+        "m0NESY",
+        "donk",
+        "kyousuke",
+        "karrigan",
+        "NiKo",
+        "sh1ro",
+        "zont1x",
+        "magixx",
+        "tN1R",
+        "TeSeS"
+      ],
+      "stars": [
+        "m0NESY",
+        "donk"
+      ],
+      "path": "maps/de_ancient/2396949_m2_de_ancient.zip",
+      "bytes": 6216301,
+      "sha256": "a17e7ab0c0d93482ea6911706757517bc74e41d5bffd0e2b51507fc9de4f3709"
+    },
+    {
+      "tag": "2396610_m1_de_anubis",
+      "map": "de_anubis",
+      "label": "Vitality vs Spirit · ANUBIS · 2396610",
+      "series": "Esports World Cup 2026",
+      "rounds": 24,
+      "players": [
+        "ZywOo",
+        "donk",
+        "apEX",
+        "flameZ",
+        "mezii",
+        "zont1x",
+        "tN1R",
+        "sh1ro",
+        "magixx",
+        "ropz"
+      ],
+      "stars": [
+        "ZywOo",
+        "donk"
+      ],
+      "path": "maps/de_anubis/2396610_m1_de_anubis.zip",
+      "bytes": 7076917,
+      "sha256": "b4409860af5a542a749bc9e8792ba34ef7886995b6f4cce34b5be88784a07915"
+    },
+    {
+      "tag": "2398739_m1_de_anubis",
+      "map": "de_anubis",
+      "label": "Falcons vs Vitality · ANUBIS · 2398739",
+      "series": "ESL Pro League Season 24",
+      "rounds": 22,
+      "players": [
+        "m0NESY",
+        "ZywOo",
+        "flameZ",
+        "kyousuke",
+        "TeSeS",
+        "ropz",
+        "NiKo",
+        "karrigan",
+        "mezii",
+        "apEX"
+      ],
+      "stars": [
+        "m0NESY",
+        "ZywOo"
+      ],
+      "path": "maps/de_anubis/2398739_m1_de_anubis.zip",
+      "bytes": 6050857,
+      "sha256": "6989192d07271b53cbcd8fe4a36a52d8cb37b01cc24023b82e757fad18d2916a"
+    },
+    {
+      "tag": "2398753_m2_de_anubis",
+      "map": "de_anubis",
+      "label": "Spirit vs Falcons · ANUBIS · 2398753",
+      "series": "ESL Pro League Season 24",
+      "rounds": 23,
+      "players": [
+        "donk",
+        "m0NESY",
+        "sh1ro",
+        "TeSeS",
+        "kyousuke",
+        "magixx",
+        "tN1R",
+        "karrigan",
+        "zont1x",
+        "NiKo"
+      ],
+      "stars": [
+        "donk",
+        "m0NESY"
+      ],
+      "path": "maps/de_anubis/2398753_m2_de_anubis.zip",
+      "bytes": 6018236,
+      "sha256": "0aa600cb5b05ce3e80f536d21d846c137e7c1577820fe370f44839ddc4b58d1f"
+    },
+    {
+      "tag": "2399751_m1_de_cache",
+      "map": "de_cache",
+      "label": "Spirit vs NAVI · CACHE · 2399751",
+      "series": "PGL Masters Bucharest 2026",
+      "rounds": 15,
+      "players": [
+        "donk",
+        "w0nderful",
+        "iM",
+        "Aleksib",
+        "zont1x",
+        "b1t",
+        "magixx",
+        "sh1ro",
+        "tN1R",
+        "makazze"
+      ],
+      "stars": [
+        "donk"
+      ],
+      "path": "maps/de_cache/2399751_m1_de_cache.zip",
+      "bytes": 3756170,
+      "sha256": "1b4b7f3bc5a1cf42f1c4ffdd990f20cc1a169739508fbb30bb508f1f97536eca"
+    },
+    {
+      "tag": "2399756_m1_de_cache",
+      "map": "de_cache",
+      "label": "Vitality vs Nemiga · CACHE · 2399756",
+      "series": "PGL Masters Bucharest 2026",
+      "rounds": 21,
+      "players": [
+        "ZywOo",
+        "ropz",
+        "SYPH0",
+        "robo",
+        "KaiR0N-",
+        "khaN",
+        "jL",
+        "mezii",
+        "Xant3r",
+        "flameZ"
+      ],
+      "stars": [
+        "ZywOo"
+      ],
+      "path": "maps/de_cache/2399756_m1_de_cache.zip",
+      "bytes": 4982358,
+      "sha256": "e3eadf7b7939dda3bec06b3bca431fdd5fdad1f3096d32982828ab2bebc641ae"
+    },
+    {
+      "tag": "2393245_m3_de_dust2",
+      "map": "de_dust2",
+      "label": "Vitality vs Spirit · DUST2 · 2393245",
+      "series": "Intel Extreme Masters Rio 2026",
+      "rounds": 18,
+      "players": [
+        "ZywOo",
+        "donk",
+        "ropz",
+        "flameZ",
+        "SH1R0",
+        "mezii",
+        "apEX",
+        "zont1x",
+        "magixx",
+        "tN1R"
+      ],
+      "stars": [
+        "ZywOo",
+        "donk"
+      ],
+      "path": "maps/de_dust2/2393245_m3_de_dust2.zip",
+      "bytes": 4557396,
+      "sha256": "9ae00f555ac99dd9490b4e18a68c3f3ea3470fe990753bd2a38f29b34623279a"
+    },
+    {
+      "tag": "2395001_m3_de_dust2",
+      "map": "de_dust2",
+      "label": "Spirit vs Falcons · DUST2 · 2395001",
+      "series": "Intel Extreme Masters Cologne Major 2026",
+      "rounds": 28,
+      "players": [
+        "donk",
+        "m0NESY",
+        "sh1ro",
+        "zont1x",
+        "magixx",
+        "tN1R",
+        "NiKo",
+        "karrigan",
+        "kyousuke",
+        "TeSeS"
+      ],
+      "stars": [
+        "donk",
+        "m0NESY"
+      ],
+      "path": "maps/de_dust2/2395001_m3_de_dust2.zip",
+      "bytes": 7599302,
+      "sha256": "4ed74de742cbeba02d565d07cf52a635673dd8f3dbe84cb363b1efc2a5cdc9bc"
+    },
+    {
+      "tag": "2398739_m2_de_dust2",
+      "map": "de_dust2",
+      "label": "Falcons vs Vitality · DUST2 · 2398739",
+      "series": "ESL Pro League Season 24",
+      "rounds": 17,
+      "players": [
+        "m0NESY",
+        "ZywOo",
+        "TeSeS",
+        "ropz",
+        "kyousuke",
+        "flameZ",
+        "NiKo",
+        "mezii",
+        "karrigan",
+        "apEX"
+      ],
+      "stars": [
+        "m0NESY",
+        "ZywOo"
+      ],
+      "path": "maps/de_dust2/2398739_m2_de_dust2.zip",
+      "bytes": 4549166,
+      "sha256": "149e15d993079ea3ab3886ae4aa550735d27744e4a533e0cc4e556e5f7297221"
+    },
+    {
+      "tag": "2389279_m1_de_inferno",
+      "map": "de_inferno",
+      "label": "Vitality vs Falcons · INFERNO · 2389279",
+      "series": "BLAST Bounty Winter 2026",
+      "rounds": 23,
+      "players": [
+        "ZywOo",
+        "m0NESY",
+        "TeSeS",
+        "flameZ",
+        "ropz",
+        "Nucleonz",
+        "kyxsan",
+        "mezii",
+        "NiKo",
+        "apEX"
+      ],
+      "stars": [
+        "ZywOo",
+        "m0NESY"
+      ],
+      "path": "maps/de_inferno/2389279_m1_de_inferno.zip",
+      "bytes": 6450573,
+      "sha256": "f0dc1fa9d3b7ed8b0d9ca1a1c52445e9dc791b9fa9036873b5fb71bcf3466431"
+    },
+    {
+      "tag": "2394999_m3_de_inferno",
+      "map": "de_inferno",
+      "label": "Falcons vs Vitality · INFERNO · 2394999",
+      "series": "Intel Extreme Masters Cologne Major 2026",
+      "rounds": 24,
+      "players": [
+        "m0NESY",
+        "ZywOo",
+        "NiKo",
+        "TeSeS",
+        "mezii",
+        "flameZ",
+        "apEX",
+        "karrigan",
+        "ropz",
+        "kyousuke"
+      ],
+      "stars": [
+        "m0NESY",
+        "ZywOo"
+      ],
+      "path": "maps/de_inferno/2394999_m3_de_inferno.zip",
+      "bytes": 7089975,
+      "sha256": "b7cc195468250be94c768355853c7ffb18942e919cf62653986e8e574c4d04c2"
+    },
+    {
+      "tag": "inferno",
+      "map": "de_inferno",
+      "label": "9z vs PARIVISION · HLTV 2395492 · Inferno",
+      "series": "Awpy fixtures / HLTV",
+      "rounds": 23,
+      "players": [
+        "zweih",
+        "max",
+        "slaxejezzz",
+        "HUASOPEEK",
+        "Jame",
+        "luchov",
+        "meyern",
+        "xiELO",
+        "HObbit",
+        "dgt"
+      ],
+      "stars": [],
+      "path": "maps/de_inferno/inferno.zip",
+      "bytes": 7068047,
+      "sha256": "26800cbbe00f9ba35c7f3374dd6c27378e7390339badab295bcb76893e359264"
+    },
+    {
+      "tag": "2396610_m3_de_mirage",
+      "map": "de_mirage",
+      "label": "Spirit vs Vitality · MIRAGE · 2396610",
+      "series": "Esports World Cup 2026",
+      "rounds": 16,
+      "players": [
+        "donk",
+        "ZywOo",
+        "apEX",
+        "sh1ro",
+        "magixx",
+        "flameZ",
+        "zont1x",
+        "ropz",
+        "mezii",
+        "tN1R"
+      ],
+      "stars": [
+        "donk",
+        "ZywOo"
+      ],
+      "path": "maps/de_mirage/2396610_m3_de_mirage.zip",
+      "bytes": 4387930,
+      "sha256": "b35ed92a6199bede8286c4dd5af436574ebb0c179fbe3ed7e1da363939986ca7"
+    },
+    {
+      "tag": "2398739_m3_de_mirage",
+      "map": "de_mirage",
+      "label": "Falcons vs Vitality · MIRAGE · 2398739",
+      "series": "ESL Pro League Season 24",
+      "rounds": 21,
+      "players": [
+        "m0NESY",
+        "ZywOo",
+        "apEX",
+        "TeSeS",
+        "karrigan",
+        "ropz",
+        "NiKo",
+        "flameZ",
+        "kyousuke",
+        "mezii"
+      ],
+      "stars": [
+        "m0NESY",
+        "ZywOo"
+      ],
+      "path": "maps/de_mirage/2398739_m3_de_mirage.zip",
+      "bytes": 5534794,
+      "sha256": "80b54e3d107a0d9e172d062d30d1f5fe8197ed15260da2b2756cde70070d7e20"
+    },
+    {
+      "tag": "2398753_m1_de_mirage",
+      "map": "de_mirage",
+      "label": "Spirit vs Falcons · MIRAGE · 2398753",
+      "series": "ESL Pro League Season 24",
+      "rounds": 21,
+      "players": [
+        "donk",
+        "m0NESY",
+        "NiKo",
+        "tN1R",
+        "TeSeS",
+        "karrigan",
+        "kyousuke",
+        "magixx",
+        "sh1ro",
+        "zont1x"
+      ],
+      "stars": [
+        "donk",
+        "m0NESY"
+      ],
+      "path": "maps/de_mirage/2398753_m1_de_mirage.zip",
+      "bytes": 5744920,
+      "sha256": "887053abe17b15cf77d683e6f055ee647494422590d5545e29d6daf86ec92ba6"
+    },
+    {
+      "tag": "mirage",
+      "map": "de_mirage",
+      "label": "B8 vs Vitality · HLTV 2394170 · Mirage",
+      "series": "Awpy fixtures / HLTV",
+      "rounds": 18,
+      "players": [
+        "s1zzi",
+        "kensizor",
+        "alex666",
+        "esenthial",
+        "apEX",
+        "ropz",
+        "ZywOo",
+        "npl",
+        "mezii",
+        "flameZ"
+      ],
+      "stars": [
+        "ZywOo"
+      ],
+      "path": "maps/de_mirage/mirage.zip",
+      "bytes": 3735723,
+      "sha256": "f5e6a81db172de8cdfa87c7813ab09e1bdc1f8a744b66556eb432944f34d30bf"
+    },
+    {
+      "tag": "2396610_m2_de_nuke",
+      "map": "de_nuke",
+      "label": "Spirit vs Vitality · NUKE · 2396610",
+      "series": "Esports World Cup 2026",
+      "rounds": 30,
+      "players": [
+        "donk",
+        "ZywOo",
+        "tN1R",
+        "zont1x",
+        "mezii",
+        "ropz",
+        "apEX",
+        "sh1ro",
+        "flameZ",
+        "magixx"
+      ],
+      "stars": [
+        "donk",
+        "ZywOo"
+      ],
+      "path": "maps/de_nuke/2396610_m2_de_nuke.zip",
+      "bytes": 7849813,
+      "sha256": "c2135d49053f7cdf4f77b7db25e0c807acc0bcaf1a5dfb2ba15915b1f9f28caf"
+    },
+    {
+      "tag": "2396949_m1_de_nuke",
+      "map": "de_nuke",
+      "label": "Spirit vs Falcons · NUKE · 2396949",
+      "series": "BLAST Open Fall 2026",
+      "rounds": 21,
+      "players": [
+        "donk",
+        "m0NESY",
+        "TeSeS",
+        "zont1x",
+        "tN1R",
+        "magixx",
+        "NiKo",
+        "karrigan",
+        "kyousuke",
+        "sh1ro"
+      ],
+      "stars": [
+        "donk",
+        "m0NESY"
+      ],
+      "path": "maps/de_nuke/2396949_m1_de_nuke.zip",
+      "bytes": 5289519,
+      "sha256": "583b930fba7034e53b25e97b577e548e2edc39ae10d9ddc5a4c7067432b04f83"
+    }
+  ]
+}
