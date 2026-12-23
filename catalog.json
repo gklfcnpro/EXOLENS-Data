@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "8739119ee5b1",
+  "version": "1c0d6c8fd6eb",
   "packs": [
     {
       "tag": "2393243_m3_de_ancient",
@@ -78,6 +78,50 @@
       "path": "maps/de_ancient/2396949_m2_de_ancient.zip",
       "bytes": 6216301,
       "sha256": "a17e7ab0c0d93482ea6911706757517bc74e41d5bffd0e2b51507fc9de4f3709"
+    },
+    {
+      "tag": "2397612_m2_de_ancient",
+      "map": "de_ancient",
+      "label": "5star vs Astralis · ANCIENT · 2397612",
+      "series": "FISSURE Playground 3",
+      "rounds": 18,
+      "players": [
+        "HooXi",
+        "Staehr",
+        "jabbi",
+        "phzy",
+        "ryu",
+        "NEUZ",
+        "ariucle",
+        "clouden",
+        "hoolig4n",
+        "rate"
+      ],
+      "stars": [],
+      "lineups": {
+        "5star": [
+          "NEUZ",
+          "ariucle",
+          "clouden",
+          "hoolig4n",
+          "rate"
+        ],
+        "Astralis": [
+          "HooXi",
+          "Staehr",
+          "jabbi",
+          "phzy",
+          "ryu"
+        ]
+      },
+      "focus": "Astralis",
+      "score": [
+        5,
+        13
+      ],
+      "path": "maps/de_ancient/2397612_m2_de_ancient.zip",
+      "bytes": 4024448,
+      "sha256": "8b2c58ea775a9989531e70e0293b6162df71e031375f1eac7b48f9fb08a5c0db"
     },
     {
       "tag": "2396610_m1_de_anubis",
@@ -158,6 +202,140 @@
       "sha256": "0aa600cb5b05ce3e80f536d21d846c137e7c1577820fe370f44839ddc4b58d1f"
     },
     {
+      "tag": "2399416_m1_de_anubis",
+      "map": "de_anubis",
+      "label": "Aurora vs Falcons · ANUBIS · 2399416",
+      "series": "Thunderpick World Championship 2026",
+      "rounds": 21,
+      "players": [
+        "m0NESY",
+        "NiKo",
+        "TeSeS",
+        "karrigan",
+        "kyousuke",
+        "Jimpphat",
+        "Wicadia",
+        "XANTARES",
+        "kyxsan",
+        "woxic"
+      ],
+      "stars": [
+        "m0NESY"
+      ],
+      "lineups": {
+        "Aurora": [
+          "Jimpphat",
+          "Wicadia",
+          "XANTARES",
+          "kyxsan",
+          "woxic"
+        ],
+        "Falcons": [
+          "NiKo",
+          "TeSeS",
+          "karrigan",
+          "kyousuke",
+          "m0NESY"
+        ]
+      },
+      "focus": "Falcons",
+      "score": [
+        8,
+        13
+      ],
+      "path": "maps/de_anubis/2399416_m1_de_anubis.zip",
+      "bytes": 5529384,
+      "sha256": "1e5bc1dc52f84a034041609395d05cf37db44a69e15986767b0ac5e0d2ec90ed"
+    },
+    {
+      "tag": "2397612_m3_de_cache",
+      "map": "de_cache",
+      "label": "5star vs Astralis · CACHE · 2397612",
+      "series": "FISSURE Playground 3",
+      "rounds": 24,
+      "players": [
+        "HooXi",
+        "Staehr",
+        "jabbi",
+        "phzy",
+        "ryu",
+        "NEUZ",
+        "ariucle",
+        "clouden",
+        "hoolig4n",
+        "rate"
+      ],
+      "stars": [],
+      "lineups": {
+        "5star": [
+          "NEUZ",
+          "ariucle",
+          "clouden",
+          "hoolig4n",
+          "rate"
+        ],
+        "Astralis": [
+          "HooXi",
+          "Staehr",
+          "jabbi",
+          "phzy",
+          "ryu"
+        ]
+      },
+      "focus": "Astralis",
+      "score": [
+        13,
+        11
+      ],
+      "path": "maps/de_cache/2397612_m3_de_cache.zip",
+      "bytes": 5768187,
+      "sha256": "0e3956f7a79e2e14133372a6b9cd835b50110f5a05bfd03b4b258fae9ef04fc1"
+    },
+    {
+      "tag": "2399749_m1_de_cache",
+      "map": "de_cache",
+      "label": "The MongolZ vs Nemiga · CACHE · 2399749",
+      "series": "PGL Masters Bucharest 2026",
+      "rounds": 18,
+      "players": [
+        "910",
+        "Techno",
+        "bLitz",
+        "cobrazera",
+        "nin9",
+        "KaiR0N-",
+        "SYPH0",
+        "Xant3r",
+        "khaN",
+        "robo"
+      ],
+      "stars": [],
+      "lineups": {
+        "The MongolZ": [
+          "910",
+          "Techno",
+          "bLitz",
+          "cobrazera",
+          "nin9"
+        ],
+        "Nemiga": [
+          "KaiR0N-",
+          "SYPH0",
+          "Xant3r",
+          "khaN",
+          "robo"
+        ]
+      },
+      "focus": "The MongolZ",
+      "score": [
+        5,
+        13
+      ],
+      "path": "maps/de_cache/2399749_m1_de_cache.zip",
+      "bytes": 4446202,
+      "sha256": "7bd3035255a0393b59009c5c07b59c6e5a4238ebe10783cacd3d313558744ea1"
+    },
+    {
       "tag": "2399751_m1_de_cache",
       "map": "de_cache",
       "label": "Spirit vs NAVI · CACHE · 2399751",
@@ -208,6 +386,50 @@
       "sha256": "e3eadf7b7939dda3bec06b3bca431fdd5fdad1f3096d32982828ab2bebc641ae"
     },
     {
+      "tag": "2399759_m3_de_cache",
+      "map": "de_cache",
+      "label": "FURIA vs Nemiga · CACHE · 2399759",
+      "series": "PGL Masters Bucharest 2026",
+      "rounds": 15,
+      "players": [
+        "FalleN",
+        "KSCERATO",
+        "YEKINDAR",
+        "molodoy",
+        "yuurih",
+        "KaiR0N-",
+        "SYPH0",
+        "Xant3r",
+        "khaN",
+        "robo"
+      ],
+      "stars": [],
+      "lineups": {
+        "FURIA": [
+          "FalleN",
+          "KSCERATO",
+          "YEKINDAR",
+          "molodoy",
+          "yuurih"
+        ],
+        "Nemiga": [
+          "KaiR0N-",
+          "SYPH0",
+          "Xant3r",
+          "khaN",
+          "robo"
+        ]
+      },
+      "focus": "FURIA",
+      "score": [
+        13,
+        2
+      ],
+      "path": "maps/de_cache/2399759_m3_de_cache.zip",
+      "bytes": 3551779,
+      "sha256": "747d7d1d682c677e5c14fbe2a2d16d665502892a00c1283bdd65762bcff6a4f5"
+    },
+    {
       "tag": "2393245_m3_de_dust2",
       "map": "de_dust2",
       "label": "Vitality vs Spirit · DUST2 · 2393245",
@@ -232,6 +454,50 @@
       "path": "maps/de_dust2/2393245_m3_de_dust2.zip",
       "bytes": 4557396,
       "sha256": "9ae00f555ac99dd9490b4e18a68c3f3ea3470fe990753bd2a38f29b34623279a"
+    },
+    {
+      "tag": "2394855_m1_de_dust2",
+      "map": "de_dust2",
+      "label": "Gaimin Gladiators vs HEROIC · DUST2 · 2394855",
+      "series": "Intel Extreme Masters Cologne Major 2026",
+      "rounds": 18,
+      "players": [
+        "Chr1zN",
+        "nilo",
+        "susp",
+        "xfl0ud",
+        "yxngstxr",
+        "HEN1",
+        "JOTA",
+        "Luken",
+        "NEKiZ",
+        "fer"
+      ],
+      "stars": [],
+      "lineups": {
+        "Gaimin Gladiators": [
+          "HEN1",
+          "JOTA",
+          "Luken",
+          "NEKiZ",
+          "fer"
+        ],
+        "HEROIC": [
+          "Chr1zN",
+          "nilo",
+          "susp",
+          "xfl0ud",
+          "yxngstxr"
+        ]
+      },
+      "focus": "HEROIC",
+      "score": [
+        5,
+        13
+      ],
+      "path": "maps/de_dust2/2394855_m1_de_dust2.zip",
+      "bytes": 5124782,
+      "sha256": "594f94cd98f514d044bd0035b6764e1a1c1cb3251ba53085394727a00dbc5f9e"
     },
     {
       "tag": "2395001_m3_de_dust2",
@@ -286,6 +552,142 @@
       "sha256": "149e15d993079ea3ab3886ae4aa550735d27744e4a533e0cc4e556e5f7297221"
     },
     {
+      "tag": "2399416_m2_de_dust2",
+      "map": "de_dust2",
+      "label": "Aurora vs Falcons · DUST2 · 2399416",
+      "series": "Thunderpick World Championship 2026",
+      "rounds": 36,
+      "players": [
+        "m0NESY",
+        "NiKo",
+        "TeSeS",
+        "karrigan",
+        "kyousuke",
+        "Jimpphat",
+        "Wicadia",
+        "XANTARES",
+        "kyxsan",
+        "woxic"
+      ],
+      "stars": [
+        "m0NESY"
+      ],
+      "lineups": {
+        "Aurora": [
+          "Jimpphat",
+          "Wicadia",
+          "XANTARES",
+          "kyxsan",
+          "woxic"
+        ],
+        "Falcons": [
+          "NiKo",
+          "TeSeS",
+          "karrigan",
+          "kyousuke",
+          "m0NESY"
+        ]
+      },
+      "focus": "Falcons",
+      "score": [
+        19,
+        17
+      ],
+      "path": "maps/de_dust2/2399416_m2_de_dust2.zip",
+      "bytes": 11405872,
+      "sha256": "c34f53b9d30f74075e25fe3b74f4f690eb335c5fc6a520e1c860518e2b052e0d"
+    },
+    {
+      "tag": "2399749_m2_de_dust2",
+      "map": "de_dust2",
+      "label": "Nemiga vs The MongolZ · DUST2 · 2399749",
+      "series": "PGL Masters Bucharest 2026",
+      "rounds": 34,
+      "players": [
+        "910",
+        "Techno",
+        "bLitz",
+        "cobrazera",
+        "nin9",
+        "KaiR0N-",
+        "SYPH0",
+        "Xant3r",
+        "khaN",
+        "robo"
+      ],
+      "stars": [],
+      "lineups": {
+        "Nemiga": [
+          "KaiR0N-",
+          "SYPH0",
+          "Xant3r",
+          "khaN",
+          "robo"
+        ],
+        "The MongolZ": [
+          "910",
+          "Techno",
+          "bLitz",
+          "cobrazera",
+          "nin9"
+        ]
+      },
+      "focus": "The MongolZ",
+      "score": [
+        19,
+        15
+      ],
+      "path": "maps/de_dust2/2399749_m2_de_dust2.zip",
+      "bytes": 10347600,
+      "sha256": "692f70a8f9964b57cfedb2f871747bf8ce6695647ad6669abe9672005dc0b621"
+    },
+    {
+      "tag": "2399756_m2_de_dust2",
+      "map": "de_dust2",
+      "label": "Nemiga vs Vitality · DUST2 · 2399756",
+      "series": "PGL Masters Bucharest 2026",
+      "rounds": 24,
+      "players": [
+        "ZywOo",
+        "flameZ",
+        "jL",
+        "mezii",
+        "ropz",
+        "KaiR0N-",
+        "SYPH0",
+        "Xant3r",
+        "khaN",
+        "robo"
+      ],
+      "stars": [
+        "ZywOo"
+      ],
+      "lineups": {
+        "Nemiga": [
+          "KaiR0N-",
+          "SYPH0",
+          "Xant3r",
+          "khaN",
+          "robo"
+        ],
+        "Vitality": [
+          "ZywOo",
+          "flameZ",
+          "jL",
+          "mezii",
+          "ropz"
+        ]
+      },
+      "focus": "Vitality",
+      "score": [
+        13,
+        11
+      ],
+      "path": "maps/de_dust2/2399756_m2_de_dust2.zip",
+      "bytes": 6857958,
+      "sha256": "52e45da19eb5788915cc58309059c7453273f39952492c6fc9c43b5d899762d4"
+    },
+    {
       "tag": "2389279_m1_de_inferno",
       "map": "de_inferno",
       "label": "Vitality vs Falcons · INFERNO · 2389279",
@@ -312,6 +714,50 @@
       "sha256": "f0dc1fa9d3b7ed8b0d9ca1a1c52445e9dc791b9fa9036873b5fb71bcf3466431"
     },
     {
+      "tag": "2394860_m2_de_inferno",
+      "map": "de_inferno",
+      "label": "HEROIC vs Liquid · INFERNO · 2394860",
+      "series": "Intel Extreme Masters Cologne Major 2026",
+      "rounds": 24,
+      "players": [
+        "Chr1zN",
+        "nilo",
+        "susp",
+        "xfl0ud",
+        "yxngstxr",
+        "EliGE",
+        "NAF",
+        "malbsMd",
+        "siuhy",
+        "ultimate"
+      ],
+      "stars": [],
+      "lineups": {
+        "HEROIC": [
+          "Chr1zN",
+          "nilo",
+          "susp",
+          "xfl0ud",
+          "yxngstxr"
+        ],
+        "Liquid": [
+          "EliGE",
+          "NAF",
+          "malbsMd",
+          "siuhy",
+          "ultimate"
+        ]
+      },
+      "focus": "HEROIC",
+      "score": [
+        11,
+        13
+      ],
+      "path": "maps/de_inferno/2394860_m2_de_inferno.zip",
+      "bytes": 7520181,
+      "sha256": "72382c2de4d28d76e3314a006cf1134f3dde334a52abfce137d21fc6be6fbf44"
+    },
+    {
       "tag": "2394999_m3_de_inferno",
       "map": "de_inferno",
       "label": "Falcons vs Vitality · INFERNO · 2394999",
@@ -336,6 +782,184 @@
       "path": "maps/de_inferno/2394999_m3_de_inferno.zip",
       "bytes": 7089975,
       "sha256": "b7cc195468250be94c768355853c7ffb18942e919cf62653986e8e574c4d04c2"
+    },
+    {
+      "tag": "2397612_m1_de_inferno",
+      "map": "de_inferno",
+      "label": "Astralis vs 5star · INFERNO · 2397612",
+      "series": "FISSURE Playground 3",
+      "rounds": 23,
+      "players": [
+        "HooXi",
+        "Staehr",
+        "jabbi",
+        "phzy",
+        "ryu",
+        "NEUZ",
+        "ariucle",
+        "clouden",
+        "hoolig4n",
+        "rate"
+      ],
+      "stars": [],
+      "lineups": {
+        "Astralis": [
+          "HooXi",
+          "Staehr",
+          "jabbi",
+          "phzy",
+          "ryu"
+        ],
+        "5star": [
+          "NEUZ",
+          "ariucle",
+          "clouden",
+          "hoolig4n",
+          "rate"
+        ]
+      },
+      "focus": "Astralis",
+      "score": [
+        10,
+        13
+      ],
+      "path": "maps/de_inferno/2397612_m1_de_inferno.zip",
+      "bytes": 6142424,
+      "sha256": "3a705dafb8d8be445ea103bdc4192e8121e1bd3df746b86b2226ce2a052cbdf1"
+    },
+    {
+      "tag": "2399746_m2_de_inferno",
+      "map": "de_inferno",
+      "label": "Legacy vs The MongolZ · INFERNO · 2399746",
+      "series": "PGL Masters Bucharest 2026",
+      "rounds": 21,
+      "players": [
+        "910",
+        "Techno",
+        "bLitz",
+        "cobrazera",
+        "nin9",
+        "arT",
+        "dumau",
+        "latto",
+        "n1ssim",
+        "try"
+      ],
+      "stars": [],
+      "lineups": {
+        "Legacy": [
+          "arT",
+          "dumau",
+          "latto",
+          "n1ssim",
+          "try"
+        ],
+        "The MongolZ": [
+          "910",
+          "Techno",
+          "bLitz",
+          "cobrazera",
+          "nin9"
+        ]
+      },
+      "focus": "The MongolZ",
+      "score": [
+        8,
+        13
+      ],
+      "path": "maps/de_inferno/2399746_m2_de_inferno.zip",
+      "bytes": 6914398,
+      "sha256": "a522c7bda50dfa8ec3ebf6e9380ddf524b80c3888a66e1d396df4db281782a9c"
+    },
+    {
+      "tag": "2399748_m1_de_inferno",
+      "map": "de_inferno",
+      "label": "FURIA vs TYLOO · INFERNO · 2399748",
+      "series": "PGL Masters Bucharest 2026",
+      "rounds": 18,
+      "players": [
+        "JamYoung",
+        "Mercury",
+        "Moseyuh",
+        "Zero",
+        "zhokiNg",
+        "FalleN",
+        "KSCERATO",
+        "YEKINDAR",
+        "molodoy",
+        "yuurih"
+      ],
+      "stars": [],
+      "lineups": {
+        "FURIA": [
+          "FalleN",
+          "KSCERATO",
+          "YEKINDAR",
+          "molodoy",
+          "yuurih"
+        ],
+        "TYLOO": [
+          "JamYoung",
+          "Mercury",
+          "Moseyuh",
+          "Zero",
+          "zhokiNg"
+        ]
+      },
+      "focus": "TYLOO",
+      "score": [
+        13,
+        5
+      ],
+      "path": "maps/de_inferno/2399748_m1_de_inferno.zip",
+      "bytes": 5499301,
+      "sha256": "7e3511aa55dfdd413a0841e8c03b24e8d6eb8aca6ddfc9976046411841ae0775"
+    },
+    {
+      "tag": "2399758_m2_de_inferno",
+      "map": "de_inferno",
+      "label": "MOUZ vs Vitality · INFERNO · 2399758",
+      "series": "PGL Masters Bucharest 2026",
+      "rounds": 20,
+      "players": [
+        "ZywOo",
+        "flameZ",
+        "jL",
+        "mezii",
+        "ropz",
+        "PR",
+        "Spinx",
+        "torzsi",
+        "xelex",
+        "xertioN"
+      ],
+      "stars": [
+        "ZywOo"
+      ],
+      "lineups": {
+        "MOUZ": [
+          "PR",
+          "Spinx",
+          "torzsi",
+          "xelex",
+          "xertioN"
+        ],
+        "Vitality": [
+          "ZywOo",
+          "flameZ",
+          "jL",
+          "mezii",
+          "ropz"
+        ]
+      },
+      "focus": "Vitality",
+      "score": [
+        13,
+        7
+      ],
+      "path": "maps/de_inferno/2399758_m2_de_inferno.zip",
+      "bytes": 5497927,
+      "sha256": "b8858d2c3068eb0abaad7a90811a36be9e0dfb6aa01ed2844a683c91d0dcc7d8"
     },
     {
       "tag": "inferno",
@@ -439,6 +1063,94 @@
       "sha256": "887053abe17b15cf77d683e6f055ee647494422590d5545e29d6daf86ec92ba6"
     },
     {
+      "tag": "2399748_m2_de_mirage",
+      "map": "de_mirage",
+      "label": "TYLOO vs FURIA · MIRAGE · 2399748",
+      "series": "PGL Masters Bucharest 2026",
+      "rounds": 15,
+      "players": [
+        "JamYoung",
+        "Mercury",
+        "Moseyuh",
+        "Zero",
+        "zhokiNg",
+        "FalleN",
+        "KSCERATO",
+        "YEKINDAR",
+        "molodoy",
+        "yuurih"
+      ],
+      "stars": [],
+      "lineups": {
+        "TYLOO": [
+          "JamYoung",
+          "Mercury",
+          "Moseyuh",
+          "Zero",
+          "zhokiNg"
+        ],
+        "FURIA": [
+          "FalleN",
+          "KSCERATO",
+          "YEKINDAR",
+          "molodoy",
+          "yuurih"
+        ]
+      },
+      "focus": "TYLOO",
+      "score": [
+        2,
+        13
+      ],
+      "path": "maps/de_mirage/2399748_m2_de_mirage.zip",
+      "bytes": 3499839,
+      "sha256": "5860010973ce535af78526ca3360f955f990af2db241be100ef9ee6a41225b6d"
+    },
+    {
+      "tag": "2399759_m4_de_mirage",
+      "map": "de_mirage",
+      "label": "Nemiga vs FURIA · MIRAGE · 2399759",
+      "series": "PGL Masters Bucharest 2026",
+      "rounds": 24,
+      "players": [
+        "FalleN",
+        "KSCERATO",
+        "YEKINDAR",
+        "molodoy",
+        "yuurih",
+        "KaiR0N-",
+        "SYPH0",
+        "Xant3r",
+        "khaN",
+        "robo"
+      ],
+      "stars": [],
+      "lineups": {
+        "Nemiga": [
+          "KaiR0N-",
+          "SYPH0",
+          "Xant3r",
+          "khaN",
+          "robo"
+        ],
+        "FURIA": [
+          "FalleN",
+          "KSCERATO",
+          "YEKINDAR",
+          "molodoy",
+          "yuurih"
+        ]
+      },
+      "focus": "FURIA",
+      "score": [
+        13,
+        11
+      ],
+      "path": "maps/de_mirage/2399759_m4_de_mirage.zip",
+      "bytes": 6900160,
+      "sha256": "7595048ff14eb3682984dccec5f2838b22b08140b7829ff97c90d6987128db3a"
+    },
+    {
       "tag": "mirage",
       "map": "de_mirage",
       "label": "B8 vs Vitality · HLTV 2394170 · Mirage",
@@ -462,6 +1174,50 @@
       "path": "maps/de_mirage/mirage.zip",
       "bytes": 3735723,
       "sha256": "f5e6a81db172de8cdfa87c7813ab09e1bdc1f8a744b66556eb432944f34d30bf"
+    },
+    {
+      "tag": "2394860_m1_de_nuke",
+      "map": "de_nuke",
+      "label": "Liquid vs HEROIC · NUKE · 2394860",
+      "series": "Intel Extreme Masters Cologne Major 2026",
+      "rounds": 18,
+      "players": [
+        "Chr1zN",
+        "nilo",
+        "susp",
+        "xfl0ud",
+        "yxngstxr",
+        "EliGE",
+        "NAF",
+        "malbsMd",
+        "siuhy",
+        "ultimate"
+      ],
+      "stars": [],
+      "lineups": {
+        "Liquid": [
+          "EliGE",
+          "NAF",
+          "malbsMd",
+          "siuhy",
+          "ultimate"
+        ],
+        "HEROIC": [
+          "Chr1zN",
+          "nilo",
+          "susp",
+          "xfl0ud",
+          "yxngstxr"
+        ]
+      },
+      "focus": "HEROIC",
+      "score": [
+        13,
+        5
+      ],
+      "path": "maps/de_nuke/2394860_m1_de_nuke.zip",
+      "bytes": 4862898,
+      "sha256": "871a99576a937c984c673a899068d8a18a03f6f67d3b317685de82b90f8e5f2a"
     },
     {
       "tag": "2396610_m2_de_nuke",
@@ -514,6 +1270,186 @@
       "path": "maps/de_nuke/2396949_m1_de_nuke.zip",
       "bytes": 5289519,
       "sha256": "583b930fba7034e53b25e97b577e548e2edc39ae10d9ddc5a4c7067432b04f83"
+    },
+    {
+      "tag": "2399416_m3_de_nuke",
+      "map": "de_nuke",
+      "label": "Falcons vs Aurora · NUKE · 2399416",
+      "series": "Thunderpick World Championship 2026",
+      "rounds": 22,
+      "players": [
+        "m0NESY",
+        "NiKo",
+        "TeSeS",
+        "karrigan",
+        "kyousuke",
+        "Jimpphat",
+        "Wicadia",
+        "XANTARES",
+        "kyxsan",
+        "woxic"
+      ],
+      "stars": [
+        "m0NESY"
+      ],
+      "lineups": {
+        "Falcons": [
+          "NiKo",
+          "TeSeS",
+          "karrigan",
+          "kyousuke",
+          "m0NESY"
+        ],
+        "Aurora": [
+          "Jimpphat",
+          "Wicadia",
+          "XANTARES",
+          "kyxsan",
+          "woxic"
+        ]
+      },
+      "focus": "Falcons",
+      "score": [
+        9,
+        13
+      ],
+      "path": "maps/de_nuke/2399416_m3_de_nuke.zip",
+      "bytes": 5733018,
+      "sha256": "859ceb226ac9f8b0a1194586162ab8b48abd4d1d8eebb6674458607b7b80fd41"
+    },
+    {
+      "tag": "2399738_m2_de_nuke",
+      "map": "de_nuke",
+      "label": "TYLOO vs 9z · NUKE · 2399738",
+      "series": "PGL Masters Bucharest 2026",
+      "rounds": 18,
+      "players": [
+        "JamYoung",
+        "Mercury",
+        "Moseyuh",
+        "Zero",
+        "zhokiNg",
+        "HUASOPEEK",
+        "dgt",
+        "luchov",
+        "max",
+        "meyern"
+      ],
+      "stars": [],
+      "lineups": {
+        "TYLOO": [
+          "JamYoung",
+          "Mercury",
+          "Moseyuh",
+          "Zero",
+          "zhokiNg"
+        ],
+        "9z": [
+          "HUASOPEEK",
+          "dgt",
+          "luchov",
+          "max",
+          "meyern"
+        ]
+      },
+      "focus": "TYLOO",
+      "score": [
+        13,
+        5
+      ],
+      "path": "maps/de_nuke/2399738_m2_de_nuke.zip",
+      "bytes": 4638085,
+      "sha256": "c6ddbd97d4efa31d43fd523e8342c25c5a61d6c425b72cf69bfb48f064e37342"
+    },
+    {
+      "tag": "2399758_m1_de_nuke",
+      "map": "de_nuke",
+      "label": "Vitality vs MOUZ · NUKE · 2399758",
+      "series": "PGL Masters Bucharest 2026",
+      "rounds": 20,
+      "players": [
+        "ZywOo",
+        "flameZ",
+        "jL",
+        "mezii",
+        "ropz",
+        "PR",
+        "Spinx",
+        "torzsi",
+        "xelex",
+        "xertioN"
+      ],
+      "stars": [
+        "ZywOo"
+      ],
+      "lineups": {
+        "Vitality": [
+          "ZywOo",
+          "flameZ",
+          "jL",
+          "mezii",
+          "ropz"
+        ],
+        "MOUZ": [
+          "PR",
+          "Spinx",
+          "torzsi",
+          "xelex",
+          "xertioN"
+        ]
+      },
+      "focus": "Vitality",
+      "score": [
+        7,
+        13
+      ],
+      "path": "maps/de_nuke/2399758_m1_de_nuke.zip",
+      "bytes": 5121140,
+      "sha256": "927a8af8ac095f93a213c61bc809598bf686c9ea20bd9b95a5d74d569f2f9ccc"
+    },
+    {
+      "tag": "2399759_m5_de_nuke",
+      "map": "de_nuke",
+      "label": "FURIA vs Nemiga · NUKE · 2399759",
+      "series": "PGL Masters Bucharest 2026",
+      "rounds": 19,
+      "players": [
+        "FalleN",
+        "KSCERATO",
+        "YEKINDAR",
+        "molodoy",
+        "yuurih",
+        "KaiR0N-",
+        "SYPH0",
+        "Xant3r",
+        "khaN",
+        "robo"
+      ],
+      "stars": [],
+      "lineups": {
+        "FURIA": [
+          "FalleN",
+          "KSCERATO",
+          "YEKINDAR",
+          "molodoy",
+          "yuurih"
+        ],
+        "Nemiga": [
+          "KaiR0N-",
+          "SYPH0",
+          "Xant3r",
+          "khaN",
+          "robo"
+        ]
+      },
+      "focus": "FURIA",
+      "score": [
+        13,
+        6
+      ],
+      "path": "maps/de_nuke/2399759_m5_de_nuke.zip",
+      "bytes": 4893183,
+      "sha256": "358c6dbe57dc2517061c1adbb453682d2654846f1bc9697eea0261cacd45f05e"
     }
   ]
 }

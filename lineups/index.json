@@ -2,46 +2,46 @@
   "schema": 1,
   "maps": {
     "de_dust2": {
-      "bytes": 1220066,
-      "sha256": "6303a2516a1ac4451223ad4b85faf1a292927f345a0e8483e33a4ab3616eb2fb",
+      "bytes": 1742128,
+      "sha256": "2df8240b7ba3c7152964b833099d24ff73f2bdb59a7980b661eac822d37b6ed3",
       "major": 2423,
-      "classic": 726
+      "classic": 1913
     },
     "de_ancient": {
-      "bytes": 990970,
-      "sha256": "87cf3304cb09adbe6389d40b8880a66ede1e67ebc10e8ddb7eb5474a6cd23ccf",
+      "bytes": 1078889,
+      "sha256": "cd62a8b5f62ba7de8bb301b0e87ca4f2c8808617263874e9c8285aff1fd6b6c5",
       "major": 1534,
-      "classic": 790
+      "classic": 974
     },
     "de_inferno": {
-      "bytes": 800975,
-      "sha256": "98c3510aac47b5d9607e7d1773970690168d2cff18468678f41d0955e7ef3cba",
+      "bytes": 1208584,
+      "sha256": "ff0d2e23ff32175d9c52098884824b099c1e7e4163014ddaa85e7c58526fcc71",
       "major": 1707,
-      "classic": 607
+      "classic": 1576
     },
     "de_cache": {
-      "bytes": 804881,
-      "sha256": "f45642b16377e689dad774639ce5cbc8e8009a1bc644c47f099cffdd8de7651d",
+      "bytes": 1057845,
+      "sha256": "0525464f68371c807a3e3a2f9bd01ab4738b04648ea4ea52500e34ecb20bf238",
       "major": 1407,
-      "classic": 394
+      "classic": 883
     },
     "de_mirage": {
-      "bytes": 1091838,
-      "sha256": "ec42733d989d9d38359e6eabb292cc985847802ae1489cebcd1e7df29b50aa5d",
+      "bytes": 1262099,
+      "sha256": "7b597480d269c3052aa4760a8af4f134c69ed3a42fc36da509ab131e05415348",
       "major": 2120,
-      "classic": 681
+      "classic": 1034
     },
     "de_anubis": {
-      "bytes": 647904,
-      "sha256": "a45a7fab1c04149acdea307bea0c0b927e58f653755a06c70343564bf2a0bfcc",
+      "bytes": 731355,
+      "sha256": "08c80bc66c01df67f43585dcb06a6314157647b15da9a6be94734ee839a18002",
       "major": 893,
-      "classic": 797
+      "classic": 999
     },
     "de_nuke": {
-      "bytes": 641198,
-      "sha256": "0571a682580672d336db43d6eaad170db363deaee345017f28505308d7bede17",
+      "bytes": 1115223,
+      "sha256": "83f351eb87fb6f08338d29eadd9d1eac089817bab106a4e1e95d64c2eecf4da9",
       "major": 586,
-      "classic": 740
+      "classic": 1571
     }
   }
 }
